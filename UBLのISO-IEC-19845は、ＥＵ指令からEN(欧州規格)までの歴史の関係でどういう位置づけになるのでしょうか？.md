@@ -1,4 +1,4 @@
-Q: OASIS Universal Business Language (UBL) ISO/IEC 19845は上記ＥＵ指令からEN(欧州規格)までの記述との関係でどういう位置づけになるのでしょうか？
+Q: OASIS Universal Business Language (UBL) ISO/IEC 19845、ＥＵ指令からEN(欧州規格)までの歴史との関係でどういう位置づけになるのでしょうか？
 
 A: 時期は重なりますが、直接の関係はありません。OASISの勧告がそのままISOに登録されたものです。
 
