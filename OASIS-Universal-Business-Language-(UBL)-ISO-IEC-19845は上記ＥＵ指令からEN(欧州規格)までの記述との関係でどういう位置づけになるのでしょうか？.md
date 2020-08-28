@@ -14,3 +14,5 @@ It is understood that OASIS and UN/CEFACT have jointly developed a set of specif
 A.19
 It is understood that OASIS creates specifications including those related to the use of XML for electronic business, that the topics pursued by OASIS are selected by its 
 technical committees are formed and operate under terms of the OASIS TC Process. OASIS seeks to promote collaboration between its technical committees and Standards Organizations or other groups developing standards and specifications, and will create liaisons and other relationships with these groups as appropriate.
+
+三分一信之
